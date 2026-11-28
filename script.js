@@ -190,3 +190,71 @@ if (form) {
     document.documentElement.classList.add('js');
   } catch (err) { /* content stays visible if anything fails */ }
 })();
+
+// ---------- Services, Process and Verified professionals motion ----------
+(() => {
+  const main = document.querySelector('.xp-main');
+  if (!main) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasIO = 'IntersectionObserver' in window;
+
+  // On-page section nav: highlight the section in view
+  const jump = main.querySelector('.xp-jump');
+  if (jump) {
+    const links = [...jump.querySelectorAll('a')];
+    const secs = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const mark = () => {
+      const y = scrollY + 170;
+      let cur = null;
+      secs.forEach((s) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = s; });
+      links.forEach((a) => {
+        const on = !!cur && a.getAttribute('href') === '#' + cur.id;
+        if (on !== a.classList.contains('on')) {
+          a.classList.toggle('on', on);
+          if (on) jump.querySelector('.wrap').scrollTo({ left: a.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' });
+        }
+      });
+    };
+    mark();
+    addEventListener('scroll', mark, { passive: true });
+  }
+
+  // Process timeline: fill the rail and light up steps as you scroll
+  const tl = main.querySelector('.xp-tl');
+  if (tl) {
+    const rail = tl.querySelector('.xp-rail');
+    const steps = [...tl.querySelectorAll('.xp-step')];
+    const upd = () => {
+      const r = rail.getBoundingClientRect();
+      const mid = innerHeight * 0.6;
+      const p = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      rail.style.setProperty('--p', p.toFixed(3));
+      steps.forEach((s) => s.classList.toggle('on', s.getBoundingClientRect().top < mid));
+    };
+    upd();
+    addEventListener('scroll', upd, { passive: true });
+    addEventListener('resize', upd);
+  }
+
+  if (reduce || !hasIO) return;
+  try {
+    const sel = '.xp-proof > div, .xp-head, .xp-aud-card, .xp-svc-intro, .xp-svc-body > *, .xp-flow li, .xp-model, .xp-table-wrap, .xp-pitch-grid > div, .xp-faq-list details, .xp-step, .xp-dur li, .xp-card, .xp-case, .xp-v-list li, .xp-match-card, .xp-area, .xp-can, .xp-read';
+    const idx = new Map();
+    const items = [...main.querySelectorAll(sel)];
+    items.forEach((el) => {
+      const key = el.parentElement;
+      const n = idx.get(key) || 0;
+      idx.set(key, n + 1);
+      el.style.setProperty('--d', Math.min(n, 6));
+      el.classList.add('rv');
+    });
+    const extra = [...main.querySelectorAll('.xp-profile')];
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    [...items, ...extra].forEach((el) => io.observe(el));
+    document.documentElement.classList.add('js');
+  } catch (err) { /* content stays visible if anything fails */ }
+})();
