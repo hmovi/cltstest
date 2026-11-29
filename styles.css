@@ -895,3 +895,18 @@ textarea{min-height:150px;resize:vertical}
   .xp-cta-sec .actions .btn{flex:1 1 100%}
 }
 .xp-btn-ghost{background:var(--ink)}
+
+/* Contact: booking, email and LinkedIn instead of a form */
+.ct-book{position:relative;overflow:hidden;padding:clamp(1.8rem,4vw,3.2rem);border-radius:32px;background:var(--mist)}
+.ct-book::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.45)}
+.ct-book>*{position:relative;z-index:1}
+.ct-k{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sand-deep);margin:0 0 .8rem}
+.ct-book h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:0 0 1rem}
+.ct-book p{max-width:34em;font-size:1.1rem;line-height:1.6}
+.ct-book .btn{margin-top:1.4rem;font-size:1.05rem}
+.ct-book .ct-small{font-size:.92rem;color:var(--mut);margin-top:.8rem}
+.info a.tile{text-decoration:none;color:inherit;transition:transform .25s var(--ease),box-shadow .25s}
+.info a.tile:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.info .tile a{color:inherit}
+@media(max-width:700px){.ct-book .btn{width:100%}}
+.nav-links a.btn[aria-current="page"]{background:var(--ink);color:var(--paper)}

@@ -34,22 +34,6 @@ function select(index, focus) {
 }
 if (tabs.length) select(0);
 
-// Contact form: opens the visitor's email app with the message filled in.
-// To send through a service instead (Formspree, Vercel Functions, etc.), replace this handler.
-const form = document.querySelector('#contact-form');
-if (form) {
-  const interest = new URLSearchParams(window.location.search).get('interest');
-  if (interest === 'expert-network') form.elements.interest.value = interest;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const d = new FormData(form);
-    const subject = encodeURIComponent(`Enquiry: ${d.get('interest')} (${d.get('name')})`);
-    const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('name')}\n${d.get('organization') || ''}\n${d.get('email')}`);
-    document.querySelector('.form-note').textContent = 'Opening your email app with your enquiry ready to send.';
-    window.location.href = `mailto:team@ctlservices.ca?subject=${subject}&body=${body}`;
-  });
-}
 
 // ---------- Home page motion ----------
 (() => {
