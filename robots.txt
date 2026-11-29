@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ctlservices.ca/sitemap.xml
+Sitemap: https://www.ctlservices.ca/sitemap.xml
