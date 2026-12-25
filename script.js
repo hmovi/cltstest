@@ -14,6 +14,63 @@ if (menuBtn) {
   });
 }
 
+// Dropdown menus: hover or click on desktop, tap to expand on mobile
+(() => {
+  const items = [...document.querySelectorAll('.nav-item')];
+  if (!items.length) return;
+  const desktop = matchMedia('(min-width:901px)');
+  const btn = (it) => it.querySelector('.nav-top');
+  const set = (it, open) => {
+    clearTimeout(it._t);
+    it.classList.toggle('open', open);
+    btn(it).setAttribute('aria-expanded', open);
+    if (!open) it._hover = false;
+  };
+  const closeAll = (except) => items.forEach((it) => { if (it !== except) set(it, false); });
+  items.forEach((it) => {
+    btn(it).addEventListener('click', () => {
+      // A click right after hover opened the menu keeps it open
+      if (it._hover) { it._hover = false; return; }
+      const open = !it.classList.contains('open');
+      closeAll(it);
+      set(it, open);
+    });
+    it.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      clearTimeout(it._t);
+      if (it.classList.contains('open')) return;
+      // When another menu is open, wait briefly so passing over a label doesn't swap menus
+      const busy = items.some((i) => i.classList.contains('open'));
+      it._t = setTimeout(() => { closeAll(it); set(it, true); it._hover = true; }, busy ? 160 : 0);
+    });
+    it.addEventListener('pointerleave', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      clearTimeout(it._t);
+      it._t = setTimeout(() => set(it, false), 220);
+    });
+    it.addEventListener('focusout', (e) => {
+      if (desktop.matches && e.relatedTarget && !it.contains(e.relatedTarget)) set(it, false);
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const it = items.find((i) => i.classList.contains('open'));
+    if (!it) return;
+    const inside = it.contains(document.activeElement);
+    set(it, false);
+    if (inside) btn(it).focus();
+  });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.nav-item')) closeAll(); });
+  // Close everything after choosing a link, including links to the same page
+  links.addEventListener('click', (e) => {
+    if (!e.target.closest('a')) return;
+    closeAll();
+    links.classList.remove('open');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', false);
+  });
+  desktop.addEventListener('change', () => closeAll());
+})();
+
 // Company switcher (home page)
 const tabs = document.querySelectorAll('.tab');
 const panels = document.querySelectorAll('.panel');
