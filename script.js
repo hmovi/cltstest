@@ -303,15 +303,17 @@ if (tabs.length) select(0);
 // ---------- Contact: show the course an institution chose ----------
 (() => {
   const data = document.getElementById('course-names');
-  const id = new URLSearchParams(location.search).get('course');
+  const q = new URLSearchParams(location.search);
+  const plan = q.get('plan');
+  const id = plan || q.get('course');
   const box = document.querySelector('.ct-book');
   if (!data || !id || !box) return;
   const names = JSON.parse(data.textContent);
   if (!Object.hasOwn(names, id)) return;
   const p = document.createElement('p');
   p.className = 'ct-course';
-  p.textContent = 'Your course: ' + names[id];
+  p.textContent = (plan ? 'You chose: ' : 'Your course: ') + names[id];
   box.querySelector('h2').before(p);
   const mail = document.querySelector('a.ct-ch[href^="mailto:"]');
-  if (mail) mail.href = 'mailto:team@ctlservices.ca?subject=' + encodeURIComponent('Buy for our institution: ' + names[id]);
+  if (mail) mail.href = 'mailto:team@ctlservices.ca?subject=' + encodeURIComponent(plan ? names[id] : 'Buy for our institution: ' + names[id]);
 })();
