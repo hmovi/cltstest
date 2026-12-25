@@ -1013,3 +1013,17 @@ textarea{min-height:150px;resize:vertical}
 .cr-card .xp-link{align-self:flex-start}
 .cr-more{margin:-.75rem 0 1.25rem}
 @media (max-width:900px){.cr-grid{grid-template-columns:minmax(0,1fr)}}
+.cr-card .btn{align-self:flex-start;min-height:48px}
+.cr-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.cr-way{display:flex;flex-direction:column;gap:1.1rem;padding:clamp(1.5rem,3vw,2.4rem);border-radius:28px;background:var(--mist)}
+.cr-way+.cr-way{background:var(--soft)}
+.cr-way h3{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.cr-way .xp-check li::before{background-color:#fff}
+.cr-way .cr-best{margin-top:auto}
+.cr-steps{margin-top:3rem}
+.cr-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem 2.5rem;margin-bottom:2.25rem}
+.cr-paths h3{font-size:1.25rem;margin-bottom:.4rem}
+.cr-paths p{color:var(--mut);font-size:1.05rem}
+.cr-paths a{color:var(--red);font-weight:500}
+.ct-course{margin-bottom:1rem;font-weight:600}
+@media (max-width:900px){.cr-ways,.cr-paths{grid-template-columns:minmax(0,1fr)}}
