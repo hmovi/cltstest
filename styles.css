@@ -1062,3 +1062,6 @@ textarea{min-height:150px;resize:vertical}
   .values .tile{min-height:0;gap:.9rem}
   .company-affiliation{justify-content:flex-start}
 }
+.legal,.legal .legal-note{opacity:1}
+.legal{color:rgba(31,31,31,.8)}
+.lms-fig figcaption{color:rgba(31,31,31,.75)}
