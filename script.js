@@ -7,10 +7,17 @@ window.addEventListener('scroll', onScroll, { passive: true });
 // Mobile menu
 const menuBtn = document.querySelector('.menu-btn');
 const links = document.querySelector('.nav-links');
+// Opening the menu locks the page behind it so only the menu scrolls
+const setMenu = (open) => {
+  links.classList.toggle('open', open);
+  document.documentElement.classList.toggle('menu-open', open);
+  if (menuBtn) menuBtn.setAttribute('aria-expanded', open);
+  if (open) links.scrollTop = 0;
+};
 if (menuBtn) {
-  menuBtn.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && links.classList.contains('open') && !links.querySelector('.nav-item.open')) { setMenu(false); menuBtn.focus(); }
   });
 }
 
@@ -34,6 +41,8 @@ if (menuBtn) {
       const open = !it.classList.contains('open');
       closeAll(it);
       set(it, open);
+      if (open && !desktop.matches) it.scrollIntoView({ block: 'nearest' });
+      if (open && !desktop.matches && it.getBoundingClientRect().top < 76) it.scrollIntoView({ block: 'start' });
     });
     it.addEventListener('pointerenter', (e) => {
       if (e.pointerType !== 'mouse' || !desktop.matches) return;
@@ -65,10 +74,9 @@ if (menuBtn) {
   links.addEventListener('click', (e) => {
     if (!e.target.closest('a')) return;
     closeAll();
-    links.classList.remove('open');
-    if (menuBtn) menuBtn.setAttribute('aria-expanded', false);
+    setMenu(false);
   });
-  desktop.addEventListener('change', () => closeAll());
+  desktop.addEventListener('change', () => { closeAll(); setMenu(false); });
 })();
 
 // Company switcher (home page)
