@@ -48,5 +48,28 @@
         }
       ]
     }
-  ]
+  ],
+  "images": {
+    "sizes": [
+      384,
+      640,
+      828,
+      1200,
+      1600
+    ],
+    "qualities": [
+      72
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2592000,
+    "remotePatterns": [
+      {
+        "protocol": "https",
+        "hostname": "hebbkx1anhila5yf.public.blob.vercel-storage.com",
+        "pathname": "/**"
+      }
+    ]
+  }
 }
