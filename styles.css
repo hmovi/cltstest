@@ -1066,3 +1066,26 @@ textarea{min-height:150px;resize:vertical}
 .legal{color:rgba(31,31,31,.8)}
 .lms-fig figcaption{color:rgba(31,31,31,.75)}
 @media (max-width:900px){.cta{padding-bottom:clamp(5.5rem,16vw,7rem)}.cta::after{width:130px;right:-45px;bottom:-45px}}
+
+/* ---------- Newsletter ---------- */
+.nl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:start}
+.nl h2{font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.nl-list{display:grid;gap:.9rem;margin-top:1.5rem}
+.nl-list li{padding-top:.9rem;border-top:1.5px solid var(--line)}
+.nl-list b{display:block}
+.nl-card{background:var(--mist);border-radius:32px;padding:clamp(1.5rem,4vw,2.75rem);position:relative;z-index:1}
+.nl-card form{padding:0;background:none;border-radius:0}
+.nl-card [hidden]{display:none}
+.nl-card small{font-weight:400}
+.nl-ok{grid-template-columns:auto 1fr;gap:.75rem;align-items:start;font-weight:400;cursor:pointer}
+.nl-ok input{width:22px;height:22px;padding:0;margin:.1rem 0 0;accent-color:var(--ink)}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nl-card .form-note{min-height:0}
+.nl-card .form-note.is-bad{color:#9b1c1c;font-weight:600}
+.nl-card button:disabled{opacity:.6;cursor:progress}
+.nl-card input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nl-fine{font-size:.95rem}
+#nl-done:focus{outline:none}
+#nl-done p{margin:.75rem 0 1.25rem}
+.foot .foot-nl{display:inline-block;margin-top:1.2rem;padding:.65rem 1.2rem;border-radius:999px;background:var(--mist);font-weight:600}
+@media (max-width:800px){.nl{grid-template-columns:minmax(0,1fr)}.nl-card{order:-1}}
