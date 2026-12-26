@@ -1,0 +1,45 @@
+# CTLS: Canadian Training & Learning Services
+
+> CTLS (Canadian Training & Learning Services) is a Vancouver, Canada company that designs and builds custom courses, workshops, full college programs and learning platforms (LMS, database and portal) for companies, colleges and institutions worldwide. Every project is built with verified Canadian professionals and shaped by instructional designers. CTLS was founded in 2026 by Hos and is part of the Soliton Power group (https://www.solitonpower.com).
+
+Key facts:
+- Based in Vancouver, Canada. Works online worldwide, in English and French; in-person delivery is arranged case by case.
+- Contact: free 30-minute consultation at https://calendly.com/hos-solitonpower/30min, or email team@ctlservices.ca. LinkedIn: https://www.linkedin.com/company/canadiantraininglearning/
+- Starting prices: workshops from $500; original course content from $3,500 per three-credit course; LMS, database and portal systems from $20,000; catalogue courses from $1,500 run live or $3,000 licensed; create-your-own-course packages from $1,500 (Course Plan), $5,500 (Guided Build) and $9,500 (Full Launch).
+- Ownership: clients own custom courses, materials and systems. Catalogue courses are licensed.
+- Verification: education, professional designations (such as CPHR, CFA and PMP), work history and project fit are checked before anyone works on a project.
+- Typical timelines: workshop 2 to 4 weeks; one custom course 6 to 10 weeks; LMS, database and portal 2 to 4 months; full program 4 to 6 months.
+
+## Pages
+
+- [Services](https://www.ctlservices.ca/services.html): courses and programs, instructional design, expert workshops, teaching and instructor training, learning technology, international institutions
+- [Courses for institutions](https://www.ctlservices.ca/courses.html): 17 courses that companies, colleges and associations can license or have CTLS run, covering AI and digital skills, trade and business growth, people and leadership, and college faculty
+- [Create your own course](https://www.ctlservices.ca/create-your-course.html): for therapists, professors, lawyers and other professionals who want to build and sell a course
+- [Prices](https://www.ctlservices.ca/prices.html): starting prices
+- [Process](https://www.ctlservices.ca/process.html): six steps from brief to improvement, with timelines
+- [Verified Canadian experts](https://www.ctlservices.ca/canadian-expertise.html): who the professionals are and how they are checked
+- [About](https://www.ctlservices.ca/about.html)
+- [Contact](https://www.ctlservices.ca/contact.html)
+- [Newsletter](https://www.ctlservices.ca/newsletter.html)
+
+## Blog
+
+- [AI in Education Systems: A Safe, Practical Guide](https://www.ctlservices.ca/blog/ai-in-education-systems.html): How to build AI into education: tutors, feedback and grading support, content, adaptive learning, analytics, privacy and the EU AI Act’s high-risk rules.
+- [AI training for employees: a simple 2027 plan](https://www.ctlservices.ca/blog/ai-training-for-employees-canada-2027.html): Nearly half of Canadian office workers have had no guidance on using AI safely at work. A simple four-part training plan any employer can start in January.
+- [B.C. Private College Records: Are You Review-Ready?](https://www.ctlservices.ca/blog/private-college-records-audit-readiness-bc.html): B.C. cancelled two private college certificates in December and is reviewing student aid. What a good college should be able to show, and how to prepare now.
+- [Budget 2026 training funding for employers and colleges](https://www.ctlservices.ca/blog/budget-2026-training-funding-employers-colleges.html): Up to $10,000 for hiring an apprentice, new support for tariff-hit employers and $2 billion for trades training. What’s proposed, and how to prepare now.
+- [Canada’s 2027 International Student Cap: College Guide](https://www.ctlservices.ca/blog/2027-international-student-cap-colleges.html): Canada expects up to 403,000 study permits in 2027, with only 150,000 for new arrivals. What the cap means for colleges, and four ways to plan.
+- [Canada’s International College Crackdown Explained](https://www.ctlservices.ca/blog/canada-crackdown-international-colleges.html): Canada’s international student reforms since 2024, explained: the study permit cap, attestation letters, DLI rules, PGWP fields and what colleges face.
+- [College outlook 2027: how to keep good programs running](https://www.ctlservices.ca/blog/college-outlook-2027-keep-programs-running.html): All three major rating agencies expect a weak 2027 for US colleges, and Canadian colleges are still cutting. Six ways to protect the programs that matter.
+- [How to Build a Small Business Training Program](https://www.ctlservices.ca/blog/workforce-training-program-small-business.html): Most Canadian employers want to reskill their people, but fewer do it. Six practical steps to build a workforce training program without a training department.
+- [How to build a course people finish in 2027](https://www.ctlservices.ca/blog/new-year-new-skills-courses-people-finish-2027.html): Learning is a popular New Year’s resolution, and most people drop it by spring. What completion data shows, and how to design a course people finish.
+- [How to design a microcredential employers trust](https://www.ctlservices.ca/blog/how-to-design-a-microcredential-employers-trust.html): Most colleges now offer microcredentials, but many employers still don’t know what they mean. Six design steps to build a short program that leads somewhere.
+- [How to start a private college in Canada: the basics](https://www.ctlservices.ca/blog/how-to-start-a-private-college-in-canada.html): How to start a private career college in Canada: provincial rules, B.C. certification, international student designation, degree authority and systems.
+- [Hybrid Learning: How to Design It Properly](https://www.ctlservices.ca/blog/future-of-education-is-hybrid.html): A guide to hybrid learning design: hybrid models, the Community of Inquiry framework, low-bandwidth design, classroom technology and assessment.
+- [International education 2027: campuses move to students](https://www.ctlservices.ca/blog/international-education-2027-campuses-move-to-students.html): At least 13 foreign universities now teach in India, with more opening in 2027. How smaller colleges can reach students abroad without building a campus.
+- [LMS Data Security: A Guide for Education Providers](https://www.ctlservices.ca/blog/lms-data-security.html): How to secure your learning management system: identity, integrations, encryption, logging, vendors and privacy law in Canada, India and Nigeria.
+- [LMS security checklist for 2027, after the Canvas breach](https://www.ctlservices.ca/blog/canvas-breach-lms-security-checklist-2027.html): The 2026 Canvas breach reached 8,809 institutions, including Canadian universities. A practical January security checklist for any college LMS.
+- [Student Visa Rules Are Tightening: What Colleges Can Do](https://www.ctlservices.ca/blog/student-visas-getting-harder-western-world.html): Canada, the UK, Australia and the US have tightened student visa rules. What changed, and how in-country and hybrid delivery can help institutions.
+- [Turn your expertise into a course in 2027: a 90-day plan](https://www.ctlservices.ca/blog/turn-your-expertise-into-a-course-2027.html): AI made basic information free, so real experience is what people pay for. An honest 90-day plan for therapists, lawyers and professors creating a course.
+- [Why Hire Canadian Instructors for Your Programs](https://www.ctlservices.ca/blog/hiring-canadian-talent-education-programs.html): How verified Canadian instructors and subject experts can strengthen programs in India, Sri Lanka and Nigeria, and how to deliver across time zones.
+- [Why Original Course Content Beats Licensed Content](https://www.ctlservices.ca/blog/original-content-educational-programs.html): Licensed content is fast, but owning your curriculum gives you control over quality, compliance, delivery and margin. How to build it properly.

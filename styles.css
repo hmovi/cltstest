@@ -3,7 +3,7 @@
 :root{
   --ink:#1f1f1f;
   --sand:#bc9a7e;
-  --sand-deep:#8a6a50;
+  --sand-deep:#7d5f47;
   --mist:#d6f4f5;
   --paper:#fefdfb;
   --line:rgba(31,31,31,.14);
@@ -1089,3 +1089,8 @@ textarea{min-height:150px;resize:vertical}
 #nl-done p{margin:.75rem 0 1.25rem}
 .foot .foot-nl{display:inline-block;margin-top:1.2rem;padding:.65rem 1.2rem;border-radius:999px;background:var(--mist);font-weight:600}
 @media (max-width:800px){.nl{grid-template-columns:minmax(0,1fr)}.nl-card{order:-1}}
+
+/* Readability: contrast fixes (WCAG AA), 2026-12-26 */
+.cb-crumbs{color:rgba(31,31,31,.75)}
+.cb-hero figcaption{color:rgba(31,31,31,.75)}
+.xp-avatar{color:var(--ink)}
